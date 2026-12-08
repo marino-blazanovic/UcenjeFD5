@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML u praksi — radionica palačinki</title>
+</head>
+<body>
+  <h1>Radionica palačinki</h1>
+  <p>Na primjeru male kuharske radionice isprobaj poveznice, popise i polje za unos.</p>
+
+  <!-- Vrijednost href počinje znakom # kada poveznica vodi na dio iste stranice. -->
+  <h2>Sadržaj radionice</h2>
+  <ul>
+    <li><a href="#recept">Pogledaj recept</a></li>
+    <li><a href="#pribor">Označi što si pripremio</a></li>
+  </ul>
+  <p>Kako radi poveznica? Oznaka <code>&lt;a&gt;</code> čini tekst klikabilnim.
+    Vrijednost <code>href="#recept"</code> vodi do naslova koji ima <code>id="recept"</code>.</p>
+
+  <h2 id="recept">Recept za palačinke</h2>
+  <h3>Sastojci</h3>
+  <!-- U popisu sastojaka redoslijed nije važan. Svaki je sastojak jedna stavka li. -->
+  <ul>
+    <li>1 jaje</li>
+    <li>150 g glatkog brašna</li>
+    <li>250 ml mlijeka</li>
+    <li>Malo ulja za tavu</li>
+  </ul>
+
+  <h3>Priprema</h3>
+  <!-- Oznaka ol daje svakom koraku broj. -->
+  <ol>
+    <li>Razmuti jaje s pola mlijeka.</li>
+    <li>Umiješaj brašno pa postupno dolij ostatak mlijeka.</li>
+    <li>Na lagano nauljenu, zagrijanu tavu izlij tanki sloj smjese.</li>
+    <li>Kad se rubovi odvoje od tave, okreni palačinku i ispeci drugu stranu.</li>
+  </ol>
+  <p><code>&lt;ul&gt;</code> služi za popis sastojaka, a <code>&lt;ol&gt;</code>
+    za korake koje pratiš redom. U oba popisa svaka je stavka unutar oznake <code>&lt;li&gt;</code>.</p>
+
+  <h2 id="pribor">Pribor za radionicu</h2>
+  <p>Klikni na naziv predmeta koji si pripremio.</p>
+  <p>
+    <input type="checkbox" id="tava">
+    <label for="tava">Tava</label>
+  </p>
+  <p>
+    <input type="checkbox" id="lopatica">
+    <label for="lopatica">Lopatica</label>
+  </p>
+  <p>Atribut <code>type="checkbox"</code> stvara potvrdni okvir.
+    Kada se <code>for</code> na oznaci <code>&lt;label&gt;</code> podudara s
+    atributom <code>id</code> na okviru, klik na tekst također mijenja kvačicu.</p>
+
+  <h2>Isprobaj sam</h2>
+  <p>U kod dodaj zdjelu kao treći predmet. Novom okviru dodijeli
+    <code>id="zdjela"</code>, poveži ga s tekstom „Zdjela” i provjeri radi li klik na taj tekst.</p>
+</body>
+</html>
