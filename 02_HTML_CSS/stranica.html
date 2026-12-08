@@ -1,79 +1,29 @@
-<!doctype html>
-<html lang="hr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Učenje HTML-a | Moja prva stranica</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
-  <header>
-    <h1>Učenje HTML-a</h1>
-    <p>Napiši svoju prvu stranicu i otvori je u pregledniku.</p>
-    <nav aria-label="Sadržaj lekcije">
-      <ul>
-        <li><a href="#primjer">Primjer stranice</a></li>
-        <li><a href="#oznake">Kako čitati oznake</a></li>
-        <li><a href="#vjezba">Samostalna vježba</a></li>
-      </ul>
-    </nav>
-  </header>
+    <div>
+        <ul>
+            <li title="Naj in grad" >Osijek</li>
+            <li>Petrijevci</li>
+            <li>Donji Miholjac</li>
+        </ul>
+    </div>
 
-  <main>
-    <section id="primjer">
-      <h2>Moja prva stranica</h2>
-      <p>U uređivaču teksta napravi datoteku <code>index.html</code>.
-        Upiši sljedeći kod, spremi datoteku i otvori je u pregledniku.</p>
-      <pre><code>&lt;!doctype html&gt;
-&lt;html lang="hr"&gt;
-&lt;head&gt;
-  &lt;meta charset="utf-8"&gt;
-  &lt;title&gt;Moj dnevnik učenja&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;h1&gt;Prvi dan&lt;/h1&gt;
-  &lt;p&gt;Danas pišem svoju prvu stranicu.&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
-      <p>U kartici preglednika potraži naziv <em>Moj dnevnik učenja</em>.
-        Na samoj stranici vidjet ćeš naslov <em>Prvi dan</em> i jedan odlomak.</p>
-    </section>
 
-    <section id="oznake">
-      <h2>Kako čitati oznake</h2>
-      <p>U primjeru <code>&lt;p&gt;Bok!&lt;/p&gt;</code> početna oznaka
-        <code>&lt;p&gt;</code> otvara odlomak, a završna oznaka
-        <code>&lt;/p&gt;</code> ga zatvara. Između njih je tekst koji čitatelj vidi.</p>
-      <dl>
-        <dt><code>&lt;html lang="hr"&gt;</code></dt>
-        <dd>Obuhvaća cijelu stranicu. Atribut <code>lang</code> označava hrvatski kao jezik dokumenta.</dd>
-        <dt><code>&lt;head&gt;</code></dt>
-        <dd>Sadrži podatke o dokumentu, poput naziva kartice i postavke kodiranja znakova.</dd>
-        <dt><code>&lt;body&gt;</code></dt>
-        <dd>Sadrži naslove, odlomke i ostali sadržaj koji preglednik prikazuje na stranici.</dd>
-      </dl>
-    </section>
 
-    <section id="vjezba">
-      <h2>Samostalna vježba</h2>
-      <ol>
-        <li>Ispod odlomka, prije oznake <code>&lt;/body&gt;</code>, dodaj podnaslov „Što sam naučio” pomoću elementa <code>h2</code>.</li>
-        <li>Ispod podnaslova napravi popis dviju stvari koje sada znaš. Upotrijebi <code>ul</code> za popis i <code>li</code> za svaku stavku.</li>
-        <li>Spremi datoteku i osvježi stranicu. Provjeri vidiš li podnaslov i dvije zasebne stavke.</li>
-      </ol>
-      <details>
-        <summary>Pogledaj jedno moguće rješenje</summary>
-        <pre><code>&lt;h2&gt;Što sam naučio&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;Napisati odlomak.&lt;/li&gt;
-  &lt;li&gt;Promijeniti naziv kartice.&lt;/li&gt;
-&lt;/ul&gt;</code></pre>
-      </details>
-    </section>
-  </main>
 
-  <footer>
-    <p>Nakon vježbe provjeri svoju datoteku pomoću alata
-      <a href="https://validator.w3.org/nu/">W3C Nu Html Checker</a>.</p>
-  </footer>
+
+<img src="slika.png" alt="Moja prva slika">
+
+
+
+
+
+
 </body>
 </html>
